@@ -1,6 +1,6 @@
 ---
 title: Python FastAPI with JWT Auth serving RAG by Voyage AI embeddings (v3)
-date: 2026-11-26
+date: 2026-11-29
 published: true
 categories:
   - Python
