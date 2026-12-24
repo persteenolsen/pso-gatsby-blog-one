@@ -1,6 +1,6 @@
 ---
 title: Python FastAPI and Vue Authentication Boilerplate Recommendations and Use Cases
-date: 2026-11-08
+date: 2026-12-24
 published: true
 categories:
   - FastAPI Authentication Use Cases
